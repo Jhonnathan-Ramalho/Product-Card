@@ -1,0 +1,42 @@
+@media (max-width: 430px) {
+
+.cartaoperfume{
+flex-direction: column;
+justify-content: center;
+height: 500px;
+}
+
+.imagem{
+    display: none;
+}
+
+.imagemmobile{
+    display: block;
+    height: 460px;
+    width: 350px;
+    border-radius: 10px 10px 0 0; 
+}
+
+.conteudo{
+    border-radius: 0 0 10px 10px;
+    width: 350px;
+    height: 500px;
+    padding-bottom: 30px;
+}
+
+.textoperfume{
+    margin-top: 25px 
+}
+
+.nomeperfume{
+    font-size: 15px;
+    margin: 20px 0 20px 0;
+}
+
+.descricaoperfume{
+    margin-bottom: 20px;
+}
+.valorcontainer{
+    margin-bottom: 20px;
+}
+}

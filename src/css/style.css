@@ -1,0 +1,102 @@
+ body{
+    background-color: hsl(30, 38%, 92%);
+}
+ 
+ main{
+    min-height: 100vh;
+    min-width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+ 
+.cartaoperfume{
+    display: flex;
+    height: 460px;
+}
+
+.imagem{
+    height: 460px;
+    width: 300px;
+    border-radius: 10px 0 0 10px;
+}
+
+.imagemmobile{
+    display: none;
+}
+
+.conteudo{
+    background-color: hsl(0, 0%, 100%);
+    height: 460px;
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    border-radius: 0 10px 10px 0;
+    padding: 0 30px;
+}
+
+.textoperfume{
+    color: hsl(228, 12%, 48%);
+    font-family: Montserrat;
+    font-weight: 500;
+    letter-spacing: 5px;
+    font-size: 12px;
+    margin-top: 8px;
+}
+
+.nomeperfume{
+    font-family: Fraunces;
+    line-height: 35px;
+    font-size: 17px;
+}
+
+.descricaoperfume{
+    color: hsl(228, 12%, 48%);
+    font-family: Montserrat;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 23px;
+}
+
+.valorcontainer{
+    display: flex;
+    align-items: center;
+}
+
+.valorfinal{
+    font-size: 35px;
+    font-family: Fraunces;
+    font-weight: 700;
+    color: hsl(158, 36%, 37%);
+    margin-right: 15px;
+}
+
+.desconto{
+    color: hsl(228, 12%, 48%);
+    text-decoration: line-through;
+    font-family: Montserrat;
+    font-size: 14px;
+}
+
+.botao{
+    background-color: hsl(158, 36%, 37%);
+    height: 50px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: ease-in-out 0.3s;
+}
+
+.botao:hover{
+    background-color: hsl(158, 42%, 18%);
+}
+
+.botaotexto{
+    color: hsl(30, 38%, 92%);
+    font-family: Montserrat;
+    font-weight: 700;
+    font-size: 14px;
+    margin-left: 10px;
+}
